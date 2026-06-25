@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hi 👋, I'm Vasanth Bukka</h1>
+<h1 align="center">Hi 👋,  I'm Vasanth Bukka</h1>
 <h3 align="center">A passionate Frontend Developer and UI/UX Designer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=reddyvasanth185-stack&label=Profile%20views&color=0e75b6&style=flat" alt="reddyvasanth185-stack" /> </p>
